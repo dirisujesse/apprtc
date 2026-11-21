@@ -17,6 +17,8 @@ from google.appengine.api import memcache
 from google.appengine.ext import testbed
 
 
+import utils.transport
+import utils.session
 class MockRequest(object):
   def get(self, key):
     return None
